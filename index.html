@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>250th</title>
+    <meta
+      name="description"
+      content="A Fourth of July fireworks display simulated in Rust-compiled WebAssembly — real shell physics, shaped bursts, and a shimmering lake reflection, live in your browser."
+    />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta property="og:title" content="250th" />
+    <meta
+      property="og:description"
+      content="Real pyrotechnic physics in your browser: peonies, willows, crossettes and shaped bursts over a rippling lake. Rust + WebAssembly."
+    />
+    <meta property="og:type" content="website" />
+    <script type="module" src="/src/main.ts"></script>
+  </head>
+  <body>
+    <main id="show" class="show">
+      <canvas aria-label="Fireworks display over a lake — click the sky to launch a shell"></canvas>
+      <div class="show-content">
+        <h1 class="wordmark">250th</h1>
+        <p class="tagline">Happy Fourth!</p>
+        <p class="show-note">
+          Every shell, spark and reflection is <strong>Rust compiled to WebAssembly</strong> —
+          real pyrotechnic physics, live on your CPU.
+          <span class="hint">Click the sky to launch your own shell!</span>
+        </p>
+      </div>
+      <button type="button" class="finale-btn" data-finale>🎆 FINALE</button>
+    </main>
+  </body>
+</html>
